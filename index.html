@@ -1,0 +1,2828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Windsor&#39;s specialist opticians since 2001. Hospital-grade 4D OCT eye exams from £50. Stockists of Cartier, DITA &amp; Tom Ford. 718 reviews, 4.7★. Book online." />
+  <title>Eye Academy Windsor — Hospital-Grade Eye Examinations &amp; Luxury Eyewear</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <style>
+/* ═══════════════════════════════════════════════════════════════════
+   EYE ACADEMY — Luxury Optician Website
+   Brand: Clinical Excellence & Luxury Eyewear
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ─── RESET & BASE ─────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy:        #0f2532;
+  --navy-mid:    #1a3a4a;
+  --teal:        #1f3b3b;
+  --teal-mid:    #2a5050;
+  --gold:        #b8975a;
+  --gold-light:  #d4af72;
+  --gold-pale:   #e8d5a3;
+  --cream:       #f8f5f0;
+  --warm-white:  #fdfcfa;
+  --charcoal:    #1e1e21;
+  --mid-grey:    #565656;
+  --light-grey:  #e4e0da;
+  --border:      rgba(184,151,90,0.18);
+  --white:       #ffffff;
+
+  --font-serif:  'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans:   'Jost', 'Helvetica Neue', Arial, sans-serif;
+
+  --ease:        cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition:  0.45s var(--ease);
+  --transition-fast: 0.25s var(--ease);
+
+  --max-width:   1440px;
+  --gutter:      clamp(1.5rem, 4vw, 4rem);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  color: var(--charcoal);
+  background: var(--warm-white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ─── TYPOGRAPHY UTILITIES ──────────────────────────────────────────── */
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+}
+
+.gold-rule {
+  width: 44px;
+  height: 1px;
+  background: var(--gold);
+  margin: 1.25rem 0;
+}
+
+.gold-rule--center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ─── LAYOUT ────────────────────────────────────────────────────────── */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.section-pad {
+  padding: 9rem 0;
+}
+
+/* ─── SCROLL REVEAL ─────────────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* First section below hero — show immediately without animation delay */
+.page-intro .reveal,
+.page-intro .reveal-left,
+.info-bar .reveal,
+.info-bar .reveal-left {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+.d1 { transition-delay: 0.08s; }
+.d2 { transition-delay: 0.16s; }
+.d3 { transition-delay: 0.24s; }
+.d4 { transition-delay: 0.32s; }
+.d5 { transition-delay: 0.40s; }
+.d6 { transition-delay: 0.48s; }
+.d7 { transition-delay: 0.56s; }
+
+/* ─── BUTTONS ───────────────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 1rem 2.5rem;
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+  border: 1px solid transparent;
+  line-height: 1;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+.btn-gold:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.btn-gold--dark {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+.btn-gold--dark:hover {
+  background: var(--gold-light);
+  color: var(--navy);
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.35);
+}
+
+.btn-outline-white:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.btn-outline-dark:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* ─── NAVIGATION ────────────────────────────────────────────────────── */
+#nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.75rem var(--gutter);
+  transition: background var(--transition), padding var(--transition), box-shadow var(--transition);
+}
+
+#nav.scrolled {
+  background: rgba(15, 37, 50, 0.97);
+  padding: 1.1rem var(--gutter);
+  box-shadow: 0 1px 0 rgba(184,151,90,0.15), 0 4px 24px rgba(0,0,0,0.25);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  z-index: 2;
+}
+
+.nav-logo-img {
+  width: 260px;
+  height: 70px;
+  object-fit: cover;
+  object-position: center 55%;
+  filter: invert(1) brightness(2);
+  transition: width var(--transition), height var(--transition), opacity var(--transition);
+}
+
+#nav.scrolled .nav-logo-img {
+  width: 220px;
+  height: 58px;
+}
+
+.nav-logo-wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.nav-logo-sub {
+  font-size: 0.55rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-top: 3px;
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.75rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.78);
+  transition: color var(--transition-fast);
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width var(--transition);
+}
+
+.nav-links a:hover {
+  color: var(--white);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links .nav-cta {
+  background: var(--gold);
+  color: var(--navy) !important;
+  font-weight: 500 !important;
+  padding: 0.65rem 1.5rem;
+  border: 1px solid var(--gold);
+  transition: background var(--transition-fast), color var(--transition-fast) !important;
+}
+
+.nav-links .nav-cta::after { display: none !important; }
+
+.nav-links .nav-cta:hover {
+  background: transparent !important;
+  color: var(--gold) !important;
+}
+
+/* Hamburger */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  padding: 6px;
+  z-index: 1001;
+}
+
+.nav-hamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: white;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.nav-hamburger.open span:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+.nav-hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.nav-hamburger.open span:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* Mobile menu overlay */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--navy);
+  z-index: 999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu a {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--white);
+  font-weight: 300;
+  padding: 0.6rem 0;
+  letter-spacing: 0.02em;
+  transition: color var(--transition-fast);
+}
+
+.mobile-menu a:hover {
+  color: var(--gold-light);
+}
+
+.mobile-menu .mobile-cta {
+  margin-top: 2.5rem;
+}
+
+/* ─── HERO ──────────────────────────────────────────────────────────── */
+#hero {
+  position: relative;
+  height: 100vh;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1614715838608-dd527c46231d?w=1920&q=85&fit=crop');
+  background-size: cover;
+  background-position: center 40%;
+  will-change: transform;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(10, 22, 32, 0.88) 0%,
+    rgba(10, 22, 32, 0.65) 55%,
+    rgba(10, 22, 32, 0.28) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 var(--gutter);
+  max-width: min(860px, 90vw);
+  margin-left: max(5vw, var(--gutter));
+}
+
+.hero-eyebrow {
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroFadeIn 0.9s var(--ease) 0.4s forwards;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 3.2vw, 3.5rem);
+  color: var(--white);
+  font-weight: 300;
+  line-height: 1.12;
+  margin-bottom: 1.75rem;
+  opacity: 0;
+  transform: translateY(28px);
+  animation: heroFadeIn 1s var(--ease) 0.6s forwards;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--gold-light);
+  display: block;
+}
+
+.hero-subtitle {
+  font-size: clamp(0.9rem, 1.3vw, 1.1rem);
+  font-weight: 400;
+  color: rgba(255,255,255,0.72);
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+  max-width: 500px;
+  margin-bottom: 3rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroFadeIn 0.9s var(--ease) 0.85s forwards;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+  opacity: 0;
+  transform: translateY(16px);
+  animation: heroFadeIn 0.9s var(--ease) 1.05s forwards;
+}
+
+@keyframes heroFadeIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll indicator */
+.hero-scroll {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  z-index: 3;
+  opacity: 0;
+  animation: heroFadeIn 0.8s ease 1.5s forwards;
+}
+
+.hero-scroll-text {
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+}
+
+.hero-scroll-line {
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, rgba(184,151,90,0.6), transparent);
+  animation: scrollPulse 2.2s ease-in-out 1.5s infinite;
+}
+
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.4; transform: scaleY(0.8); }
+  50%       { opacity: 1;   transform: scaleY(1); }
+}
+
+/* ─── WHY EYE ACADEMY ───────────────────────────────────────────────── */
+#why {
+  background: var(--cream);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 680px;
+}
+
+.why-image-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.why-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.9s ease;
+}
+
+.why-image-wrap:hover img {
+  transform: scale(1.04);
+}
+
+.why-image-caption {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 2.5rem;
+  right: 2.5rem;
+  padding: 1rem 1.5rem;
+  border-left: 2px solid var(--gold);
+  background: rgba(10, 22, 32, 0.65);
+  backdrop-filter: blur(10px);
+}
+
+.why-image-caption p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--white);
+  line-height: 1.6;
+}
+
+.why-content {
+  padding: 7rem 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.why-content h2 {
+  font-size: clamp(2.4rem, 3.5vw, 3.6rem);
+  color: var(--navy);
+  line-height: 1.1;
+  margin: 1rem 0 1.75rem;
+}
+
+.why-content p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--mid-grey);
+  margin-bottom: 1.5rem;
+}
+
+.why-link {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  transition: gap var(--transition-fast), color var(--transition-fast);
+}
+
+.why-link:hover {
+  gap: 1rem;
+  color: var(--navy);
+}
+
+.why-link::after { content: '→'; font-size: 1rem; }
+
+.why-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 3.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--light-grey);
+}
+
+.stat .stat-number {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: var(--navy);
+  line-height: 1;
+  margin-bottom: 0.35rem;
+}
+
+.stat .stat-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mid-grey);
+}
+
+/* ─── SERVICES ──────────────────────────────────────────────────────── */
+#services {
+  background: var(--warm-white);
+  padding: 9rem 0;
+}
+
+.services-intro {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 5.5rem;
+}
+
+.services-intro h2 {
+  font-size: clamp(2.4rem, 3.5vw, 3.8rem);
+  color: var(--navy);
+  margin: 1rem 0;
+}
+
+.services-intro p {
+  font-size: 1rem;
+  color: var(--mid-grey);
+  line-height: 1.85;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  background: var(--light-grey);
+  border: 1px solid var(--light-grey);
+}
+
+.service-card {
+  background: var(--warm-white);
+  padding: 2.75rem 2.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: background var(--transition-fast);
+  cursor: default;
+}
+
+.service-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.55s var(--ease);
+}
+
+.service-card:hover {
+  background: var(--cream);
+}
+
+.service-card:hover::after {
+  transform: scaleX(1);
+}
+
+.service-card--dark {
+  background: var(--navy);
+  cursor: default;
+}
+
+.service-card--dark:hover {
+  background: var(--navy-mid);
+}
+
+.service-num {
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  color: var(--gold);
+  letter-spacing: 0.12em;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.service-icon {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 1.25rem;
+  opacity: 0.45;
+  transition: opacity var(--transition-fast);
+}
+
+.service-card:hover .service-icon {
+  opacity: 0.85;
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.service-card--dark h3 {
+  color: var(--white);
+  font-size: 1.55rem;
+  margin-top: 1rem;
+}
+
+.service-card--dark h3 em {
+  font-style: italic;
+  color: var(--gold-light);
+  display: block;
+}
+
+.service-card p {
+  font-size: 0.875rem;
+  color: var(--mid-grey);
+  line-height: 1.8;
+  margin-bottom: 1.75rem;
+}
+
+.service-card--dark p {
+  color: rgba(255,255,255,0.5);
+  margin-top: 0.75rem;
+}
+
+.service-arrow-link {
+  font-size: 0.67rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: gap var(--transition-fast);
+}
+
+.service-card:hover .service-arrow-link {
+  gap: 0.9rem;
+}
+
+.service-arrow-link::after { content: '→'; font-size: 0.9rem; }
+
+/* ─── LUXURY EYEWEAR ────────────────────────────────────────────────── */
+#eyewear {
+  background: var(--navy);
+  padding: 9rem 0 0;
+  overflow: hidden;
+}
+
+.eyewear-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 7rem;
+  align-items: center;
+}
+
+.eyewear-content .eyebrow { color: var(--gold); }
+
+.eyewear-content h2 {
+  font-size: clamp(2.4rem, 3.5vw, 3.8rem);
+  color: var(--white);
+  margin: 1rem 0 1.5rem;
+  line-height: 1.08;
+}
+
+.eyewear-content h2 em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.eyewear-content p {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.62);
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+}
+
+.eyewear-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.eyewear-image-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+
+.eyewear-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+  filter: brightness(0.9) contrast(1.05) saturate(0.95);
+}
+
+.eyewear-image-wrap:hover img {
+  transform: scale(1.04);
+}
+
+/* Marquee */
+.brand-marquee {
+  margin-top: 6rem;
+  padding: 3.5rem 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  overflow: hidden;
+}
+
+.brand-marquee-label {
+  text-align: center;
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.22);
+  margin-bottom: 2.5rem;
+}
+
+.marquee-track {
+  display: flex;
+  gap: 3.5rem;
+  width: max-content;
+  animation: marqueeScroll 30s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(255,255,255,0.3);
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+  transition: color var(--transition-fast);
+  cursor: default;
+  user-select: none;
+}
+
+.brand-name:hover {
+  color: var(--gold-light);
+}
+
+.brand-sep {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.1);
+  align-self: center;
+  flex-shrink: 0;
+}
+
+/* ─── TESTIMONIALS ──────────────────────────────────────────────────── */
+#testimonials {
+  background: var(--navy);
+  padding: 5rem 0;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  overflow: hidden;
+}
+
+.testimonials-label {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 0;
+  width: max-content;
+  animation: testimonialScroll 48s linear infinite;
+}
+
+.testimonial-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes testimonialScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.testimonial-card {
+  min-width: 400px;
+  max-width: 400px;
+  padding: 2rem 3rem 2rem 2.5rem;
+  border-left: 1px solid rgba(184,151,90,0.2);
+}
+
+.testimonial-stars {
+  color: var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+
+.testimonial-card cite {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-style: normal;
+}
+
+/* ─── BOOK CTA ──────────────────────────────────────────────────────── */
+#book {
+  position: relative;
+  overflow: hidden;
+}
+
+.book-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=1920&q=80&fit=crop');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.book-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    140deg,
+    rgba(10, 22, 32, 0.95) 0%,
+    rgba(31, 59, 59, 0.88) 100%
+  );
+}
+
+.book-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 9rem var(--gutter);
+}
+
+.book-content .eyebrow {
+  display: inline-block;
+  margin-bottom: 1.75rem;
+}
+
+.book-content h2 {
+  font-size: clamp(2.8rem, 5.5vw, 5.5rem);
+  color: var(--white);
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+}
+
+.book-content h2 em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.book-content p {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.62);
+  max-width: 540px;
+  margin: 0 auto 3rem;
+  line-height: 1.85;
+}
+
+.location-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 3.5rem;
+}
+
+.location-tag {
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+  padding: 0.45rem 1.1rem;
+  border: 1px solid rgba(255,255,255,0.12);
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+/* ─── BLOG / JOURNAL ────────────────────────────────────────────────── */
+#blog {
+  background: var(--cream);
+  padding: 9rem 0;
+}
+
+.blog-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 4.5rem;
+}
+
+.blog-header-left h2 {
+  font-size: clamp(2.2rem, 3vw, 3.2rem);
+  color: var(--navy);
+  margin-top: 0.75rem;
+}
+
+.blog-view-all {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.blog-view-all:hover { color: var(--navy); }
+.blog-view-all::after { content: '→'; font-size: 1rem; }
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.blog-card {
+  background: var(--warm-white);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 64px rgba(15,37,50,0.12);
+}
+
+.blog-card-img {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.blog-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.blog-card:hover .blog-card-img img {
+  transform: scale(1.07);
+}
+
+.blog-card-body {
+  padding: 2rem;
+}
+
+.blog-tag {
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.blog-card-body h3 {
+  font-size: 1.25rem;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+}
+
+.blog-card-body p {
+  font-size: 0.875rem;
+  color: var(--mid-grey);
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+}
+
+.blog-read-more {
+  font-size: 0.67rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--navy);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: gap var(--transition-fast), color var(--transition-fast);
+}
+
+.blog-card:hover .blog-read-more {
+  gap: 0.85rem;
+  color: var(--gold);
+}
+
+.blog-read-more::after { content: '→'; }
+
+/* ─── FOOTER ────────────────────────────────────────────────────────── */
+#footer {
+  background: var(--charcoal);
+}
+
+.footer-top {
+  padding: 5.5rem 0 4rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.1fr;
+  gap: 4rem;
+}
+
+/* Brand col */
+.footer-logo-img {
+  width: 240px;
+  height: 64px;
+  object-fit: cover;
+  object-position: center 55%;
+  display: block;
+  margin-bottom: 0.5rem;
+  filter: invert(1) brightness(2);
+}
+
+.footer-brand-tagline {
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 1.75rem;
+  font-family: var(--font-sans);
+}
+
+.footer-brand p {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.4);
+  line-height: 1.85;
+  margin-bottom: 2rem;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social-btn {
+  width: 36px; height: 36px;
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.35);
+  font-size: 0.75rem;
+  transition: border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+}
+
+.social-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(184,151,90,0.06);
+}
+
+/* Footer cols */
+.footer-col h4 {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.28);
+  margin-bottom: 1.75rem;
+  font-weight: 500;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-col ul li a {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.5);
+  transition: color var(--transition-fast);
+  line-height: 1;
+}
+
+.footer-col ul li a:hover {
+  color: var(--gold);
+}
+
+/* Location list specifics */
+.location-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem !important;
+}
+
+.loc-name {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.65) !important;
+  transition: color var(--transition-fast);
+}
+
+.loc-detail {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.28) !important;
+  margin-top: 2px;
+}
+
+.location-item:hover .loc-name {
+  color: var(--gold) !important;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.07);
+  padding: 1.75rem 0;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-copyright {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.22);
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.footer-bottom-links a {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.22);
+  transition: color var(--transition-fast);
+}
+
+.footer-bottom-links a:hover {
+  color: var(--gold);
+}
+
+/* ─── RESPONSIVE ────────────────────────────────────────────────────── */
+@media (max-width: 1200px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .eyewear-inner {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-image-wrap {
+    min-height: 420px;
+  }
+
+  .why-content {
+    padding: 4rem 3rem;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  :root { --gutter: 1.5rem; }
+
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+
+  #nav { padding: 1.25rem var(--gutter); }
+  #nav.scrolled { padding: 1rem var(--gutter); }
+
+  .hero-content { margin-left: 0; max-width: 100%; }
+  .hero-title { font-size: clamp(1.8rem, 7vw, 2.6rem); }
+
+  .section-pad { padding: 6rem 0; }
+  #services, #eyewear, #blog { padding: 6rem 0; }
+
+  .services-grid { grid-template-columns: 1fr; }
+  .services-intro { margin-bottom: 3rem; }
+
+  .why-stats { grid-template-columns: 1fr 1fr; }
+  .why-content { padding: 3.5rem var(--gutter); }
+
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .footer-bottom-inner {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  .footer-bottom-links { justify-content: center; }
+
+  .hero-scroll { display: none; }
+
+  .book-bg { background-attachment: scroll; }
+
+  .testimonial-card { min-width: 300px; }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: clamp(1.6rem, 8vw, 2.2rem); }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { text-align: center; }
+  .services-grid { grid-template-columns: 1fr; }
+  .why-stats { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   SUB-PAGE STYLES — shared across all interior pages
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ─── PAGE HERO (shorter than homepage) ─────────────────────────── */
+.page-hero {
+  position: relative;
+  height: 62vh;
+  min-height: 480px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 5rem;
+  overflow: hidden;
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+  transition: transform 0.1s linear;
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(10,22,32,0.92) 0%,
+    rgba(10,22,32,0.6) 60%,
+    rgba(10,22,32,0.82) 100%
+  );
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 var(--gutter);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.page-hero-breadcrumb {
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.page-hero-breadcrumb a {
+  color: rgba(255,255,255,0.35);
+  transition: color var(--transition-fast);
+}
+
+.page-hero-breadcrumb a:hover { color: var(--gold); }
+.page-hero-breadcrumb span { color: rgba(255,255,255,0.18); }
+
+.page-hero-eyebrow {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: heroFadeIn 0.8s var(--ease) 0.3s forwards;
+  margin-bottom: 1rem;
+}
+
+.page-hero-title {
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  color: var(--white);
+  font-weight: 300;
+  line-height: 1.04;
+  opacity: 0;
+  transform: translateY(24px);
+  animation: heroFadeIn 0.9s var(--ease) 0.5s forwards;
+}
+
+.page-hero-title em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.page-hero-sub {
+  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  font-weight: 400;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.85;
+  max-width: 560px;
+  margin-top: 1.25rem;
+  opacity: 0;
+  transform: translateY(16px);
+  animation: heroFadeIn 0.8s var(--ease) 0.7s forwards;
+}
+
+/* ─── PAGE INTRO SECTION ─────────────────────────────────────────── */
+.page-intro {
+  background: var(--cream);
+  padding: 7rem 0;
+}
+
+.page-intro-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.page-intro-inner.centered {
+  grid-template-columns: 1fr;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.page-intro-inner.centered .gold-rule { margin: 1.25rem auto; }
+
+.page-intro-label h2 {
+  font-size: clamp(1.8rem, 2.6vw, 2.8rem);
+  color: var(--navy);
+  margin: 1rem 0 0;
+  line-height: 1.15;
+}
+
+.page-intro-body p {
+  font-size: 1rem;
+  color: var(--mid-grey);
+  line-height: 1.95;
+  margin-bottom: 1.5rem;
+}
+
+.page-intro-body p:last-child { margin-bottom: 0; }
+
+/* ─── INFO BAR ───────────────────────────────────────────────────── */
+.info-bar {
+  background: var(--navy);
+  padding: 2rem var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: rgba(255,255,255,0.7);
+}
+
+.info-item-icon {
+  width: 28px;
+  height: 28px;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+.info-item-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.info-item-value {
+  font-size: 1rem;
+  font-family: var(--font-serif);
+  color: var(--white);
+}
+
+/* ─── CONTENT SECTION (white bg) ────────────────────────────────── */
+.content-section {
+  background: var(--warm-white);
+  padding: 7rem 0;
+}
+
+.content-section.alt {
+  background: var(--cream);
+}
+
+.content-section.dark {
+  background: var(--navy);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 5rem;
+}
+
+.section-header h2 {
+  font-size: clamp(2.2rem, 3.5vw, 3.4rem);
+  color: var(--navy);
+  margin: 1rem 0;
+  line-height: 1.1;
+}
+
+.section-header.dark h2 { color: var(--white); }
+
+.section-header p {
+  font-size: 1rem;
+  color: var(--mid-grey);
+  line-height: 1.9;
+  margin-top: 1rem;
+}
+
+.section-header.dark p { color: rgba(255,255,255,0.55); }
+
+/* ─── EXAM TIER CARDS ────────────────────────────────────────────── */
+.tier-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  background: var(--light-grey);
+  border: 1px solid var(--light-grey);
+}
+
+.tier-card {
+  background: var(--warm-white);
+  padding: 3rem 2rem;
+  position: relative;
+  transition: background var(--transition-fast);
+  overflow: hidden;
+}
+
+.tier-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.55s var(--ease);
+}
+
+.tier-card:hover { background: var(--cream); }
+.tier-card:hover::after { transform: scaleX(1); }
+
+.tier-badge {
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  display: inline-block;
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.tier-status {
+  display: inline-block;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 2px;
+  margin-bottom: 0.75rem;
+  margin-left: 0.5rem;
+}
+.tier-status--popular {
+  background: var(--navy);
+  color: var(--gold);
+}
+.tier-status--recommended {
+  background: var(--gold);
+  color: #fff;
+}
+
+.tier-price {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--charcoal);
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+  opacity: 0.8;
+}
+
+.tier-card h3 {
+  font-size: 1.6rem;
+  color: var(--navy);
+  margin-bottom: 1rem;
+  line-height: 1.15;
+}
+
+.tier-card p {
+  font-size: 0.875rem;
+  color: var(--mid-grey);
+  line-height: 1.85;
+}
+
+/* ─── FEATURE LIST ITEMS ─────────────────────────────────────────── */
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+  margin-top: 1rem;
+}
+
+.feature-item {
+  padding: 2.5rem 2rem;
+  background: var(--warm-white);
+  border-left: 2px solid var(--border);
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.feature-item:hover {
+  border-color: var(--gold);
+  background: var(--cream);
+}
+
+.feature-item h3 {
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.feature-item p {
+  font-size: 0.875rem;
+  color: var(--mid-grey);
+  line-height: 1.85;
+}
+
+/* ─── TREATMENT CARDS ────────────────────────────────────────────── */
+.treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.treatment-card {
+  background: var(--warm-white);
+  padding: 2.75rem 2.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition-fast);
+}
+
+.treatment-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 64px rgba(15,37,50,0.1);
+  background: var(--cream);
+}
+
+.treatment-num {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  color: var(--gold);
+  opacity: 0.18;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.treatment-card h3 {
+  font-size: 1.3rem;
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.treatment-card p {
+  font-size: 0.875rem;
+  color: var(--mid-grey);
+  line-height: 1.85;
+}
+
+/* ─── TEST / NUMBERED CARDS ──────────────────────────────────────── */
+.test-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--light-grey);
+}
+
+.test-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 0;
+  border-bottom: 1px solid var(--light-grey);
+  transition: background var(--transition-fast);
+}
+
+.test-item:last-child { border-bottom: none; }
+
+.test-item:hover { background: var(--cream); }
+
+.test-num-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  padding: 2rem;
+}
+
+.test-num {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.test-content {
+  padding: 2.25rem 2.5rem;
+}
+
+.test-content h3 {
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.test-content p {
+  font-size: 0.875rem;
+  color: var(--mid-grey);
+  line-height: 1.85;
+}
+
+/* ─── SIGNS / SYMPTOM LIST ───────────────────────────────────────── */
+.signs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.sign-item {
+  background: var(--cream);
+  padding: 1.75rem 1.5rem;
+  border-top: 2px solid var(--gold);
+  font-size: 0.9rem;
+  color: var(--charcoal);
+  line-height: 1.7;
+}
+
+/* ─── BRAND GRID (Luxury Eyewear page) ───────────────────────────── */
+.brand-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border: 1px solid var(--light-grey);
+}
+
+.brand-grid-item {
+  flex: 0 0 20%;
+  padding: 1.5rem 2rem;
+  border-right: 1px solid var(--light-grey);
+  border-bottom: 1px solid var(--light-grey);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--mid-grey);
+  transition: background var(--transition-fast), color var(--transition-fast);
+  cursor: default;
+}
+
+.brand-grid-item:hover {
+  background: var(--navy);
+  color: var(--gold-light);
+}
+
+/* ─── TWO-COLUMN EDITORIAL ───────────────────────────────────────── */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.editorial-grid.reversed { direction: rtl; }
+.editorial-grid.reversed > * { direction: ltr; }
+
+.editorial-img {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+}
+
+.editorial-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.editorial-img:hover img { transform: scale(1.04); }
+
+.editorial-copy h2 {
+  font-size: clamp(2rem, 3vw, 3.2rem);
+  color: var(--navy);
+  margin: 1rem 0 1.5rem;
+  line-height: 1.1;
+}
+
+.editorial-copy p {
+  font-size: 1rem;
+  color: var(--mid-grey);
+  line-height: 1.95;
+  margin-bottom: 1.5rem;
+}
+
+.editorial-copy .btn { margin-top: 1rem; }
+
+/* ─── BOOK CTA STRIP (inline) ────────────────────────────────────── */
+.cta-strip {
+  background: var(--navy);
+  padding: 5rem var(--gutter);
+  text-align: center;
+}
+
+.cta-strip .eyebrow {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.cta-strip h2 {
+  font-size: clamp(2.2rem, 4vw, 3.8rem);
+  color: var(--white);
+  font-weight: 300;
+  margin-bottom: 1.25rem;
+}
+
+.cta-strip h2 em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.cta-strip p {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.55);
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.85;
+}
+
+/* ─── BLOG ARTICLE PAGE ──────────────────────────────────────────── */
+.article-body {
+  background: var(--warm-white);
+  padding: 6rem 0;
+}
+
+.article-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.article-inner h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  color: var(--navy);
+  margin: 2.5rem 0 1rem;
+  line-height: 1.15;
+}
+
+.article-inner p {
+  font-size: 1.05rem;
+  color: var(--mid-grey);
+  line-height: 1.95;
+  margin-bottom: 1.5rem;
+}
+
+.article-inner ul, .article-inner ol {
+  margin: 1rem 0 1.5rem 1.5rem;
+}
+
+.article-inner li {
+  font-size: 1.05rem;
+  color: var(--mid-grey);
+  line-height: 1.85;
+  margin-bottom: 0.5rem;
+}
+
+.article-inner .article-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  color: var(--charcoal);
+  line-height: 1.75;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--light-grey);
+}
+
+/* ─── SUB-PAGE RESPONSIVE ────────────────────────────────────────── */
+@media (max-width: 1200px) {
+  .tier-grid { grid-template-columns: repeat(2, 1fr); }
+  .treatment-grid { grid-template-columns: repeat(2, 1fr); }
+  .brand-grid-item { flex: 0 0 25%; }
+}
+
+@media (max-width: 900px) {
+  .page-intro-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .feature-list { grid-template-columns: 1fr; }
+  .editorial-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .editorial-grid.reversed { direction: ltr; }
+  .signs-grid { grid-template-columns: repeat(2, 1fr); }
+  .brand-grid-item { flex: 0 0 33.33%; }
+}
+
+@media (max-width: 768px) {
+  .page-hero { height: 50vh; min-height: 380px; padding-bottom: 3.5rem; }
+  .page-intro { padding: 5rem 0; }
+  .content-section { padding: 5rem 0; }
+  .tier-grid { grid-template-columns: 1fr; }
+  .treatment-grid { grid-template-columns: 1fr; }
+  .test-item { grid-template-columns: 60px 1fr; }
+  .signs-grid { grid-template-columns: 1fr; }
+  .brand-grid-item { flex: 0 0 50%; }
+  .info-bar { gap: 2rem; flex-direction: column; text-align: center; }
+  .cta-strip { padding: 4rem var(--gutter); }
+  .section-header { margin-bottom: 3rem; }
+}
+
+</style>
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230f2532'/><text y='24' x='4' font-size='22' fill='%23b8975a' font-family='serif'>E</text></svg>">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════════════════════════════ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+
+  <!-- Logo -->
+  <a href="#hero" class="nav-logo" aria-label="Eye Academy — Home">
+    <img
+      src="https://polite-gnome-ab8866.netlify.app/assets/logo.png"
+      alt="Eye Academy"
+      class="nav-logo-img"
+    />
+  </a>
+
+  <!-- Desktop links -->
+  <ul class="nav-links" role="list">
+    <li><a href="#why">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#eyewear">Eyewear</a></li>
+    <li><a href="#blog">Journal</a></li>
+    <li><a href="#footer">Locations</a></li>
+    <li><a href="https://www.patientbookings.co.uk/EyeAcademy/" class="nav-cta" target="_blank" rel="noopener">Book Appointment</a></li>
+  </ul>
+
+  <!-- Mobile hamburger -->
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <a href="#why">About</a>
+  <a href="#services">Services</a>
+  <a href="#eyewear">Eyewear</a>
+  <a href="#blog">Journal</a>
+  <a href="#footer">Locations</a>
+  <a href="https://www.patientbookings.co.uk/EyeAcademy/" class="btn btn-gold mobile-cta" target="_blank" rel="noopener">Book Appointment</a>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     1. HERO
+══════════════════════════════════════════════════════════════════ -->
+<section id="hero" aria-label="Hero">
+
+  <!-- Background image -->
+  <div class="hero-bg" id="hero-bg" role="img" aria-label="Close-up of luxury eyewear frames"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <!-- Content -->
+  <div class="hero-content">
+    <span class="eyebrow hero-eyebrow">Est. 2001 · Specialist Independent Opticians</span>
+
+    <h1 class="hero-title">
+      Hospital-grade eye care.<br>
+      Luxury eyewear from Cartier to Tom Ford.<br>
+      One address — <em>no referral needed.</em>
+    </h1>
+
+    <p class="hero-subtitle">
+      4D retinal scanning used by NHS hospital eye departments. Moorfields-affiliated clinicians. 718 reviews at 4.7★. Examinations from £50.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://www.patientbookings.co.uk/EyeAcademy/" class="btn btn-gold" target="_blank" rel="noopener">
+        Reserve My Examination
+      </a>
+      <a class='btn btn-outline-white' href='/pages/eye-test-advisor'>
+        Which Test Do I Need?
+      </a>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll" aria-hidden="true">
+    <span class="hero-scroll-text">Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     2. WHY EYE ACADEMY
+══════════════════════════════════════════════════════════════════ -->
+<section id="why" aria-label="About Eye Academy">
+  <div class="why-grid">
+
+    <!-- Left: editorial image -->
+    <div class="why-image-wrap reveal-left">
+      <img
+        src="https://images.squarespace-cdn.com/content/v1/620ea8ce9120b70f79367da2/1657640288085-B9I60G2NU2RDNF9KYLR2/childs-ee-header-min.png"
+        alt="Specialist optometrist performing a comprehensive eye examination"
+        loading="lazy"
+        width="900"
+        height="1100"
+      />
+      <div class="why-image-caption" aria-hidden="true">
+        <p>"Where clinical precision meets personal artistry — every detail considered, every patient heard."</p>
+      </div>
+    </div>
+
+    <!-- Right: copy -->
+    <div class="why-content">
+      <span class="eyebrow reveal">Invest In Your Eyecare</span>
+      <h2 class="reveal d1">The examination your<br>eyes have been waiting for</h2>
+      <div class="gold-rule reveal d2"></div>
+
+      <p class="reveal d2">
+        Most people have never had a truly thorough eye test — because in the NHS, it usually requires a hospital referral. Eye Academy delivers the same hospital-grade diagnostics your GP would refer you for: the Heidelberg Spectralis 4D OCT used in NHS hospital eye departments, led by Moorfields-affiliated optometrists on the GOC specialist register. No referral. No waiting list. Available this week. From £139.
+      </p>
+      <p class="reveal d3">
+        As authorised stockists of the world's most prestigious collections — Tom Ford, Cartier, DITA, Oliver Peoples, Cutler &amp; Gross and 50 more — we bring an exclusive curated edit you won't find on any high street. Personal styling consultations included.
+      </p>
+
+      <a class='why-link reveal d4' href='/pages/about-us' rel='noopener' target='_blank'>
+        Discover Our Story
+      </a>
+
+      <!-- Stats -->
+      <div class="why-stats" role="list">
+        <div class="stat reveal d3" role="listitem">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Locations across England</span>
+        </div>
+        <div class="stat reveal d4" role="listitem">
+          <span class="stat-number">55+</span>
+          <span class="stat-label">Curated Brands</span>
+        </div>
+        <div class="stat reveal d5" role="listitem">
+          <span class="stat-number">718</span>
+          <span class="stat-label">Reviews · 4.7★</span>
+        </div>
+        <div class="stat reveal d6" role="listitem">
+          <span class="stat-number">Est. 2001</span>
+          <span class="stat-label">Specialist Opticians</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     3. OUR SERVICES
+══════════════════════════════════════════════════════════════════ -->
+<section id="services" aria-label="Our Services">
+  <div class="container">
+
+    <div class="services-intro">
+      <span class="eyebrow reveal">What We Offer</span>
+      <h2 class="reveal d1">A Complete Vision<br>of Eyecare</h2>
+      <div class="gold-rule gold-rule--center reveal d2"></div>
+      <p class="reveal d2">
+        From routine examinations to advanced specialist clinics and curated luxury eyewear — every aspect of your eye health, beautifully considered.
+      </p>
+    </div>
+
+    <div class="services-grid" role="list">
+
+      <!-- 01 Eye Examinations -->
+      <div class="service-card reveal d1" role="listitem">
+        <span class="service-num">01</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="16" cy="16" r="9"/>
+          <circle cx="16" cy="16" r="3.5"/>
+          <line x1="16" y1="4" x2="16" y2="7.5"/>
+          <line x1="16" y1="24.5" x2="16" y2="28"/>
+          <line x1="4" y1="16" x2="7.5" y2="16"/>
+          <line x1="24.5" y1="16" x2="28" y2="16"/>
+        </svg>
+        <h3>Eye Examinations</h3>
+        <p>Hospital-grade comprehensive examinations using cutting-edge diagnostic technology, including our Optomap retinal imaging for a panoramic view of your retina in a single scan.</p>
+        <a class='service-arrow-link' href='/pages/eye-examinations' rel='noopener' target='_blank'>Learn More →</a>
+      </div>
+
+      <!-- 02 Luxury Eyewear -->
+      <div class="service-card reveal d2" role="listitem">
+        <span class="service-num">02</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M3 16 Q16 6 29 16 Q16 26 3 16Z"/>
+          <circle cx="16" cy="16" r="4"/>
+        </svg>
+        <h3>Luxury Eyewear</h3>
+        <p>As authorised stockists of the world's most prestigious collections — Tom Ford, Cartier, DITA, Cutler &amp; Gross and more — we bring an exclusive curated edit you won't find anywhere else.</p>
+        <a class='service-arrow-link' href='/pages/luxury-eyewear' rel='noopener' target='_blank'>Explore Collections →</a>
+      </div>
+
+      <!-- 03 Contact Lenses -->
+      <div class="service-card reveal d3" role="listitem">
+        <span class="service-num">03</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="11" cy="16" r="6.5"/>
+          <circle cx="21" cy="16" r="6.5"/>
+          <line x1="11" y1="9.5" x2="21" y2="9.5"/>
+        </svg>
+        <h3>Contact Lenses</h3>
+        <p>Expert fitting and support for all lens wearers. Our hassle-free subscription service delivers fresh lenses automatically — so you never have to set a reminder again.</p>
+        <a class='service-arrow-link' href='/pages/contact-lenses' rel='noopener' target='_blank'>Learn More →</a>
+      </div>
+
+      <!-- 04 Myopia Management -->
+      <div class="service-card reveal d4" role="listitem">
+        <span class="service-num">04</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M7 26 L16 6 L25 26"/>
+          <line x1="10" y1="20" x2="22" y2="20"/>
+        </svg>
+        <h3>Myopia Management</h3>
+        <p>Specialist use of specially designed contact and spectacle lenses to slow the progression of myopia in children and young adults — protecting their vision for life.</p>
+        <a class='service-arrow-link' href='/pages/myopia-management' rel='noopener' target='_blank'>Myopia Management →</a>
+      </div>
+
+      <!-- 05 Dry Eye Clinic -->
+      <div class="service-card reveal d1" role="listitem">
+        <span class="service-num">05</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M16 4 Q22 12 22 18 a6 6 0 0 1-12 0 Q10 12 16 4Z"/>
+        </svg>
+        <h3>Dry Eye Clinic</h3>
+        <p>Our specialist clinics fully investigate the causes and effects of dry eye symptoms, offering advanced in-clinic treatments including BlephEx, heated eye wands, and punctal plugs.</p>
+        <a class='service-arrow-link' href='/pages/dry-eye-clinic' rel='noopener' target='_blank'>Dry Eye Assessment — £130 →</a>
+      </div>
+
+      <!-- 06 Glaucoma Clinic -->
+      <div class="service-card reveal d2" role="listitem">
+        <span class="service-num">06</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="16" cy="16" r="12"/>
+          <circle cx="16" cy="16" r="6"/>
+          <line x1="16" y1="4" x2="16" y2="10"/>
+          <line x1="16" y1="22" x2="16" y2="28"/>
+          <line x1="4" y1="16" x2="10" y2="16"/>
+          <line x1="22" y1="16" x2="28" y2="16"/>
+        </svg>
+        <h3>Glaucoma Clinic</h3>
+        <p>Hospital-grade Glaucoma assessment tailored to investigate and diagnose the condition at its earliest stage — providing peace of mind and expert ongoing management.</p>
+        <a class='service-arrow-link' href='/pages/glaucoma-clinic' rel='noopener' target='_blank'>Glaucoma Assessment — from £150 →</a>
+      </div>
+
+      <!-- 07 Visual Stress -->
+      <div class="service-card reveal d3" role="listitem">
+        <span class="service-num">07</span>
+        <svg class="service-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M5 11 L16 5 L27 11 L27 21 L16 27 L5 21 Z"/>
+          <circle cx="16" cy="16" r="3.5"/>
+        </svg>
+        <h3>Visual Stress</h3>
+        <p>Comprehensive vision assessments for patients experiencing reading difficulties — checking for underlying visual anomalies and providing targeted, evidence-based interventions.</p>
+        <a class='service-arrow-link' href='/pages/visual-stress' rel='noopener' target='_blank'>Visual Stress Assessment →</a>
+      </div>
+
+      <!-- 08 CTA card -->
+      <div class="service-card service-card--dark reveal d4" role="listitem" aria-label="Book an appointment">
+        <span class="service-num" style="color: rgba(184,151,90,0.4);">—</span>
+        <h3>
+          Private<br>
+          <em>Independent Care</em>
+        </h3>
+        <p>As an independent practice, we offer comprehensive private care packages with no compromises — tailored entirely to you, across all six of our locations.</p>
+        <a href="https://www.patientbookings.co.uk/EyeAcademy/" class="btn btn-gold" target="_blank" rel="noopener" style="margin-top: auto; display: inline-block;">
+          Reserve Your Appointment
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     4. LUXURY EYEWEAR (DARK)
+══════════════════════════════════════════════════════════════════ -->
+<section id="eyewear" aria-label="Luxury Eyewear">
+
+  <div class="container">
+    <div class="eyewear-inner">
+
+      <!-- Left: copy -->
+      <div class="eyewear-content">
+        <span class="eyebrow reveal">Curated Collections</span>
+        <h2 class="reveal d1">
+          The World's Finest<br>
+          <em>Eyewear, Here.</em>
+        </h2>
+        <div class="gold-rule reveal d2"></div>
+        <p class="reveal d2">
+          As authorised stockists of the most prestigious eyewear houses, we curate a collection that transcends function. Each frame is selected for its craftsmanship, design heritage, and wearability — from bold statements to quiet luxury.
+        </p>
+        <p class="reveal d3">
+          Our experienced dispensing team provides a personal styling consultation to ensure your frames complement not just your face, but who you are. Step into our boutique and discover eyewear as an expression of self.
+        </p>
+        <div class="eyewear-actions reveal d4">
+          <a class='btn btn-gold' href='/pages/luxury-eyewear' rel='noopener' target='_blank'>View Collections</a>
+          <a class='btn btn-outline-white' href='/blog/' rel='noopener' target='_blank'>Online Shop</a>
+        </div>
+      </div>
+
+      <!-- Right: image -->
+      <div class="eyewear-image-wrap reveal d2">
+        <img
+          src="https://images.unsplash.com/photo-1614715838608-dd527c46231d?w=900&q=85&fit=crop"
+          alt="Luxury designer eyewear frames displayed on a minimalist surface"
+          loading="lazy"
+          width="900"
+          height="675"
+        />
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Brand marquee -->
+  <div class="brand-marquee" aria-label="Our eyewear brand partners">
+    <p class="brand-marquee-label" aria-hidden="true">Our Eyewear Partners</p>
+    <div class="marquee-track" aria-hidden="true">
+      <!-- Set 1 -->
+      <span class="brand-name">Tom Ford</span><span class="brand-sep">·</span>
+      <span class="brand-name">Cartier</span><span class="brand-sep">·</span>
+      <span class="brand-name">Gucci</span><span class="brand-sep">·</span>
+      <span class="brand-name">Cutler &amp; Gross</span><span class="brand-sep">·</span>
+      <span class="brand-name">DITA</span><span class="brand-sep">·</span>
+      <span class="brand-name">Andy Wolf</span><span class="brand-sep">·</span>
+      <span class="brand-name">Oliver Peoples</span><span class="brand-sep">·</span>
+      <span class="brand-name">Gotti</span><span class="brand-sep">·</span>
+      <span class="brand-name">HUG Spectacles</span><span class="brand-sep">·</span>
+      <span class="brand-name">Coral Eyewear</span><span class="brand-sep">·</span>
+      <span class="brand-name">Nikon Lenswear</span><span class="brand-sep">·</span>
+      <span class="brand-name">Victoria Beckham</span><span class="brand-sep">·</span>
+      <span class="brand-name">MOSCOT</span><span class="brand-sep">·</span>
+      <!-- Set 2 (seamless loop duplicate) -->
+      <span class="brand-name">Tom Ford</span><span class="brand-sep">·</span>
+      <span class="brand-name">Cartier</span><span class="brand-sep">·</span>
+      <span class="brand-name">Gucci</span><span class="brand-sep">·</span>
+      <span class="brand-name">Cutler &amp; Gross</span><span class="brand-sep">·</span>
+      <span class="brand-name">DITA</span><span class="brand-sep">·</span>
+      <span class="brand-name">Andy Wolf</span><span class="brand-sep">·</span>
+      <span class="brand-name">Oliver Peoples</span><span class="brand-sep">·</span>
+      <span class="brand-name">Gotti</span><span class="brand-sep">·</span>
+      <span class="brand-name">HUG Spectacles</span><span class="brand-sep">·</span>
+      <span class="brand-name">Coral Eyewear</span><span class="brand-sep">·</span>
+      <span class="brand-name">Nikon Lenswear</span><span class="brand-sep">·</span>
+      <span class="brand-name">Victoria Beckham</span><span class="brand-sep">·</span>
+      <span class="brand-name">MOSCOT</span><span class="brand-sep">·</span>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     5. TESTIMONIALS (scrolling strip)
+══════════════════════════════════════════════════════════════════ -->
+<section id="testimonials" aria-label="Patient testimonials">
+  <div class="testimonials-label">
+    <span class="eyebrow" style="display:inline-block">What Our Patients Say</span>
+  </div>
+
+  <div class="testimonial-track" aria-hidden="true">
+    <!-- Set 1 -->
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"First class. Staff are polite, knowledgeable and very professional, explaining each stage of a very thorough examination. I can safely recommend Eye Academy without hesitation."</blockquote>
+      <cite>— Philip W.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"A worthwhile investment in peace of mind — not just for carefully fitted and perfectly focused new glasses, but for the clinical confidence they provide every single visit."</blockquote>
+      <cite>— Stephen R.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"Exceptional customer service. Everyone treats you with dignity and care. The clinical team went above and beyond — I cannot recommend Eye Academy highly enough."</blockquote>
+      <cite>— Carol M.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"The whole team are very helpful, kind and caring. Excellent recommendations regarding frames and lenses. A truly specialist practice with a wonderfully personal touch."</blockquote>
+      <cite>— Graham P.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"I always recommend Eye Academy to my friends. Everything is explained beautifully — why my eyes have changed and exactly how they'll be properly looked after going forward."</blockquote>
+      <cite>— Margaret F.</cite>
+    </div>
+    <!-- Set 2 (loop) -->
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"First class. Staff are polite, knowledgeable and very professional, explaining each stage of a very thorough examination. I can safely recommend Eye Academy without hesitation."</blockquote>
+      <cite>— Philip W.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"A worthwhile investment in peace of mind — not just for carefully fitted and perfectly focused new glasses, but for the clinical confidence they provide every single visit."</blockquote>
+      <cite>— Stephen R.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"Exceptional customer service. Everyone treats you with dignity and care. The clinical team went above and beyond — I cannot recommend Eye Academy highly enough."</blockquote>
+      <cite>— Carol M.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"The whole team are very helpful, kind and caring. Excellent recommendations regarding frames and lenses. A truly specialist practice with a wonderfully personal touch."</blockquote>
+      <cite>— Graham P.</cite>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <blockquote>"I always recommend Eye Academy to my friends. Everything is explained beautifully — why my eyes have changed and exactly how they'll be properly looked after going forward."</blockquote>
+      <cite>— Margaret F.</cite>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     6. BOOK APPOINTMENT CTA
+══════════════════════════════════════════════════════════════════ -->
+<section id="book" aria-label="Book an appointment">
+  <div class="book-bg" role="img" aria-label="Cinematic portrait background"></div>
+  <div class="book-overlay" aria-hidden="true"></div>
+  <div class="book-content">
+    <span class="eyebrow reveal">Begin Your Journey</span>
+    <h2 class="reveal d1">
+      Your Vision Deserves<br>
+      <em>the Very Best.</em>
+    </h2>
+    <p class="reveal d2">
+      Book a comprehensive eye examination at your nearest Eye Academy location. Our specialist optometrists are ready to provide the clinical excellence and personal care you deserve.
+    </p>
+
+    <div class="location-tags reveal d3" role="list" aria-label="Our locations">
+      <span class="location-tag" role="listitem">Banbury</span>
+      <span class="location-tag" role="listitem">Windsor</span>
+      <span class="location-tag" role="listitem">Strood</span>
+      <span class="location-tag" role="listitem">Cobham</span>
+      <span class="location-tag" role="listitem">Ferndown</span>
+      <span class="location-tag" role="listitem">Kensington</span>
+    </div>
+
+    <div class="reveal d4">
+      <a href="https://www.patientbookings.co.uk/EyeAcademy/" class="btn btn-gold" target="_blank" rel="noopener" style="padding: 1.15rem 3.5rem; font-size: 0.76rem;">
+        Reserve Your Appointment
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     7. BLOG / JOURNAL
+══════════════════════════════════════════════════════════════════ -->
+<section id="blog" aria-label="Eye Academy Journal">
+  <div class="container">
+
+    <div class="blog-header">
+      <div class="blog-header-left">
+        <span class="eyebrow reveal">The Eye Academy Journal</span>
+        <h2 class="reveal d1">Insights &amp; Expertise</h2>
+      </div>
+      <a class='blog-view-all reveal' href='/blog/' rel='noopener' target='_blank'>
+        View All Articles
+      </a>
+    </div>
+
+    <div class="blog-grid">
+
+      <!-- Article 1 -->
+      <article class="blog-card reveal d1">
+        <div class="blog-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1763455735552-7173a186d297?w=700&q=80&fit=crop"
+            alt="Autumn leaves and seasonal eye care"
+            loading="lazy"
+            width="700"
+            height="394"
+          />
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Eye Health</span>
+          <h3>5 Essential Eye Care Tips for the Autumn Season</h3>
+          <p>As autumn arrives with its vibrant colours and cooler air, discover five practical tips to keep your eyes in top condition throughout the season.</p>
+          <a class='blog-read-more' href='/blog/autumn-eye-care' rel='noopener' target='_blank'>Read Article</a>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="blog-card reveal d2">
+        <div class="blog-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1647360353216-702817a8b013?w=700&q=80&fit=crop"
+            alt="Night driving on a motorway"
+            loading="lazy"
+            width="700"
+            height="394"
+          />
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Lenses &amp; Technology</span>
+          <h3>See the Road Better: Nikon SeeCoat Drive for Night Driving</h3>
+          <p>Discover how specialist lens coatings can transform your night driving experience — reducing glare and enhancing clarity where it matters most.</p>
+          <a class='blog-read-more' href='/blog/night-driving' rel='noopener' target='_blank'>Read Article</a>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="blog-card reveal d3">
+        <div class="blog-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1764468500385-9b5fe8fb5f77?w=700&q=80&fit=crop"
+            alt="Luxury designer sunglasses for summer"
+            loading="lazy"
+            width="700"
+            height="394"
+          />
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Eyewear</span>
+          <h3>Elevate Your Summer Style with Our Exquisite Sunglasses Collections</h3>
+          <p>From Tom Ford's timeless sophistication to Cartier's unmistakable luxury — explore our curated summer sunglasses edit for every discerning taste.</p>
+          <a class='blog-read-more' href='/blog/sunglasses-collections' rel='noopener' target='_blank'>Read Article</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════
+     8. FOOTER
+══════════════════════════════════════════════════════════════════ -->
+<footer id="footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img src="https://polite-gnome-ab8866.netlify.app/assets/logo.png" alt="Eye Academy" class="footer-logo-img" />
+          <span class="footer-brand-tagline">Specialist Independent Opticians</span>
+          <p>
+            Clinical excellence and curated luxury eyewear across six locations in England.
+            Where the art of seeing meets the art of wearing.
+          </p>
+          <div class="footer-socials" aria-label="Social media links">
+            <a href="https://www.instagram.com/eyeacademyuk" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4.5"/>
+                <circle cx="17.6" cy="6.4" r="1.4" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigate -->
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul role="list">
+            <li><a href="#why">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#eyewear">Luxury Eyewear</a></li>
+            <li><a href="#blog">Journal</a></li>
+            <li><a href='/blog/' rel='noopener' target='_blank'>Online Shop</a></li>
+            <li><a href="https://www.patientbookings.co.uk/EyeAcademy/" target="_blank" rel="noopener">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul role="list">
+            <li><a href='/pages/eye-examinations' rel='noopener' target='_blank'>Eye Examinations</a></li>
+            <li><a href='/pages/luxury-eyewear' rel='noopener' target='_blank'>Luxury Eyewear</a></li>
+            <li><a href='/pages/contact-lenses' rel='noopener' target='_blank'>Contact Lenses</a></li>
+            <li><a href='/pages/myopia-management' rel='noopener' target='_blank'>Myopia Management</a></li>
+            <li><a href='/pages/dry-eye-clinic' rel='noopener' target='_blank'>Dry Eye Clinic</a></li>
+            <li><a href='/pages/glaucoma-clinic' rel='noopener' target='_blank'>Glaucoma Clinic</a></li>
+            <li><a href='/pages/visual-stress' rel='noopener' target='_blank'>Visual Stress</a></li>
+          </ul>
+        </div>
+
+        <!-- Patient Tools -->
+        <div class="footer-col">
+          <h4>Patient Tools</h4>
+          <ul role="list">
+            <li><a href='/pages/eye-test-advisor'>Eye Test Advisor</a></li>
+            <li><a href='/pages/eye-examinations'>All Examinations</a></li>
+            <li><a href="https://www.patientbookings.co.uk/EyeAcademy/" target="_blank" rel="noopener">Book Online</a></li>
+            <li><a href='/blog/'>Eye Health Journal</a></li>
+          </ul>
+        </div>
+
+        <!-- Locations -->
+        <div class="footer-col">
+          <h4>Our Locations</h4>
+          <ul role="list">
+            <li>
+              <a href="https://www.eyeacademy.com/eye-academy-windsor" target="_blank" rel="noopener" class="location-item">
+                <span class="loc-name">Windsor</span>
+                <span class="loc-detail">49 King Edward Court · SL4 1TG</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.peepersopticians.com" target="_blank" rel="noopener" target="_blank" rel="noopener" class="location-item">
+                <span class="loc-name">Banbury</span>
+                <span class="loc-detail">Oxfordshire</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.niallokaneoptometrists.com" target="_blank" rel="noopener" class="location-item">
+                <span class="loc-name">Strood, Rochester</span>
+                <span class="loc-detail">78–80 High Street · ME2 4AR</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.ellisandthompson.com" target="_blank" rel="noopener" target="_blank" rel="noopener" class="location-item">
+                <span class="loc-name">Cobham</span>
+                <span class="loc-detail">Surrey</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.underwoodeyecare.com" target="_blank" rel="noopener" target="_blank" rel="noopener" class="location-item">
+                <span class="loc-name">Ferndown</span>
+                <span class="loc-detail">Dorset</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.davidfaulder.com" target="_blank" rel="noopener" target="_blank" rel="noopener" class="location-item">
+                <span class="loc-name">Kensington</span>
+                <span class="loc-detail">London</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <p class="footer-copyright">
+          &copy; 2026 The Eye Academy (Richmond) Limited. All rights reserved. Company No. 4317626
+        </p>
+        <ul class="footer-bottom-links" role="list">
+          <li><a href="https://www.eyeacademy.com/privacy-cookie-policy" target="_blank" rel="noopener">Privacy Policy</a></li>
+          <li><a href="https://www.eyeacademy.com/privacy-cookie-policy" target="_blank" rel="noopener">Cookie Policy</a></li>
+          <li><a href="https://www.eyeacademy.com/terms-of-service" target="_blank" rel="noopener">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script>
+/* ═══════════════════════════════════════════════════════════════════
+   EYE ACADEMY — Main JavaScript
+   Handles: Nav scroll, scroll reveal, parallax, mobile menu, smooth scroll
+   ═══════════════════════════════════════════════════════════════════ */
+
+(function () {
+  'use strict';
+
+  /* ── Sticky / scrolled nav ─────────────────────────────────────── */
+  const nav = document.getElementById('nav');
+
+  function updateNav() {
+    if (window.scrollY > 70) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
+  }
+
+  window.addEventListener('scroll', updateNav, { passive: true });
+  updateNav();
+
+  /* ── Hero parallax ─────────────────────────────────────────────── */
+  const heroBg = document.getElementById('hero-bg');
+
+  if (heroBg) {
+    window.addEventListener('scroll', function () {
+      const scrolled = window.scrollY;
+      if (scrolled < window.innerHeight * 1.5) {
+        heroBg.style.transform = 'translateY(' + (scrolled * 0.28) + 'px)';
+      }
+    }, { passive: true });
+  }
+
+  /* ── Scroll reveal ─────────────────────────────────────────────── */
+  const revealEls = document.querySelectorAll('.reveal, .reveal-left');
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0,
+      rootMargin: '0px 0px 200px 0px'
+    });
+
+    revealEls.forEach(function (el) {
+      observer.observe(el);
+    });
+  } else {
+    // Fallback: show everything
+    revealEls.forEach(function (el) {
+      el.classList.add('visible');
+    });
+  }
+
+  /* ── Mobile menu ───────────────────────────────────────────────── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileLinks = mobileMenu ? mobileMenu.querySelectorAll('a') : [];
+
+  function openMenu() {
+    mobileMenu.classList.add('open');
+    hamburger.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  if (hamburger) {
+    hamburger.addEventListener('click', function () {
+      if (mobileMenu.classList.contains('open')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+  }
+
+  mobileLinks.forEach(function (link) {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Close on escape
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && mobileMenu && mobileMenu.classList.contains('open')) {
+      closeMenu();
+    }
+  });
+
+  /* ── Smooth scroll for in-page anchors ─────────────────────────── */
+  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener('click', function (e) {
+      const href = this.getAttribute('href');
+      if (href === '#') return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        const navHeight = nav ? nav.offsetHeight : 80;
+        const top = target.getBoundingClientRect().top + window.scrollY - navHeight;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  /* ── Active nav link highlight on scroll ───────────────────────── */
+  const sections = document.querySelectorAll('section[id]');
+  const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+
+  function highlightActiveSection() {
+    const scrollPos = window.scrollY + 120;
+    sections.forEach(function (section) {
+      const top = section.offsetTop;
+      const bottom = top + section.offsetHeight;
+      const id = section.getAttribute('id');
+
+      navAnchors.forEach(function (a) {
+        if (a.getAttribute('href') === '#' + id) {
+          if (scrollPos >= top && scrollPos < bottom) {
+            a.style.color = 'var(--gold-light)';
+          } else {
+            a.style.color = '';
+          }
+        }
+      });
+    });
+  }
+
+  window.addEventListener('scroll', highlightActiveSection, { passive: true });
+
+})();
+
+</script>
+
+</body>
+</html>
